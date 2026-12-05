@@ -1,0 +1,3 @@
+stack: maven-library
+commands:
+  verify: (if grep -q spotless pom.xml; then mvn -s settings.xml -B -q spotless:check; fi) && mvn -s settings.xml -B verify
